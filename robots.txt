@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kasouzou.github.io/Gakuhu-Website/sitemap.xml

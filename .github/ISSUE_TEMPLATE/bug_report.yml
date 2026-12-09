@@ -1,0 +1,40 @@
+name: 不具合の報告
+description: アプリや紹介ページで見つかった問題をお知らせください。
+title: "[不具合] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご報告ありがとうございます。ここに記入した内容は公開されます。
+        個人情報を含むご相談は [お問い合わせ](https://kasouzou.com/src/pages/contact/contact) をご利用ください。
+  - type: dropdown
+    id: target
+    attributes:
+      label: 対象
+      options:
+        - Androidアプリ
+        - iOS / iPadOSアプリ
+        - 紹介サイト・README
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 端末・OS・アプリのバージョン
+      description: 紹介サイトの場合はブラウザー名もご記入ください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 起きたこと
+      description: どの画面で何が起きましたか？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現する手順
+      description: 問題が起きるまでの操作を順番に教えてください。
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作

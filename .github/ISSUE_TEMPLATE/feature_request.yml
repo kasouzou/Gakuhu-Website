@@ -1,0 +1,18 @@
+name: 改善のご提案
+description: 使いやすくするためのアイデアをお寄せください。
+title: "[提案] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: どんな場面で使いたいですか？
+      description: 現在困っていることや、実現したいことを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: ご提案
+      description: どのような機能や表示があると助かりますか？
+    validations:
+      required: true
